@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Development Guidelines for Copy-For-AI
 
 ## Build Commands
